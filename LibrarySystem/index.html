@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div class="box">
+        <h1 class="heading" id="main-title">Simple Library System</h1>
+        
+        <button class="addbtn" id="toggle-form-btn">Add New Book</button>
+
+        <div id="form-container" class="hidden">  
+            <h2 class="subheading">Add New Book</h2>
+            <div class="form-grid">
+                <div class="input-group">
+                    <label>Title:</label>
+
+                    <input type="text" id="input-title">
+                </div>
+                <div class="input-group">
+                    <label>Author:</label>
+                    <input type="text" id="input-author">
+                </div>
+                <button id="add-book-confirm" class="submit-btn">Add Book</button>
+            </div>
+        </div>
+        
+        <h2 class="subheading">Book Collection</h2>
+        
+        <div class="subbox" id="book-grid">
+            
+            <div class="book-card" data-id="1" >
+                <h3 class="book-title">Pride and Prejudice</h3>
+                <p class="book-author">Author: Jane Austen</p>
+
+                <p class="book-status">Status: Available</p>
+                <div class="card-buttons">
+                    <button class="action-btn" data-action >Borrow</button>
+                    <button class="remove-btn" data-action>Remove</button>
+                </div>                                         
+            </div>
+
+            <div class="book-card" data-id="2"> 
+                <h3 class="book-title">The Digital Age</h3>
+                <p class="book-author">Author: Mark Stevenson</p>
+                <p class="book-status">Status: Available</p>
+                <div class="card-buttons">
+                    <button class="action-btn" data-action>Borrow</button>
+                    <button class="remove-btn" data-action>Remove</button>
+                </div>
+            </div>
+
+           <div class="book-card" data-id="3">
+                <h3 class="book-title">Programming Basics</h3>
+                <p class="book-author">Author: John Smith</p>
+                <p class="book-status">Status: Available</p>
+                <div class="card-buttons">
+                    <button class="action-btn" data-action>Borrow</button>
+                    <button class="remove-btn" data-action>Remove</button>
+                </div>
+            </div>
+
+            <div class="book-card" data-id="4">
+                <h3 class="book-title">Artificial Intelligence</h3>
+                <p class="book-author">Author: Alan Turing</p>
+                <p class="book-status">Status: Available</p>
+                <div class="card-buttons">
+                    <button class="action-btn" data-action>Borrow</button>
+                    <button class="remove-btn" data-action>Remove</button>
+                </div>
+            </div>
+
+            <div class="book-card" data-id="5">
+                <h3 class="book-title">HTML Mastery</h3>
+                <p class="book-author">Author: Tim Berners</p>
+                <p class="book-status">Status: Available</p>
+                <div class="card-buttons">
+                    <button class="action-btn" data-action >Borrow</button>
+                    <button class="remove-btn" data-action>Remove</button>
+                </div>
+            </div>
+
+            <div class="book-card" data-id="6">
+                <h3 class="book-title">CSS Secrets</h3>
+                <p class="book-author">Author: Lea Verou</p>
+                <p class="book-status">Status: Available</p>
+                <div class="card-buttons">
+                    <button class="action-btn" data-action>Borrow</button>
+                    <button class="remove-btn" data-action>Remove</button>
+                </div>
+            </div>
+
+            <div class="book-card" data-id="7">
+                <h3 class="book-title">JavaScript Pro</h3>
+                <p class="book-author">Author: Brendan Eich</p>
+                <p class="book-status">Status: Available</p>
+                <div class="card-buttons">
+                    <button class="action-btn" data-action >Borrow</button>
+                    <button class="remove-btn" data-action>Remove</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,129 @@
+ * {
+    background-color: rgb(234, 230, 225);
+    box-sizing: border-box; /* Prevents layout breaking */
+    margin: 0;
+    padding: 0;
+}
+
+.box {
+    background-color: white;
+    min-height: 100vh; /* Allows box to grow for 7+ books */
+    width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+/* Ensure white background for these containers */
+.box, .subbox, .book-card, #form-container, .form-grid {
+    background-color: white !important;
+}
+
+.heading {
+    margin-bottom: 15px;
+    text-align: center;
+    background-color: white;
+    padding-top: 20px;
+}
+
+.addbtn {
+    display: block;
+    margin: 0 auto 20px auto;
+    height: 35px;
+    width: 150px;
+    background-color: rgb(100, 48, 205);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.subheading {
+    background-color: white;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+}
+
+.subbox {
+    display: grid;      
+    grid-template-columns: 1fr 1fr; /* Two columns as per your 1st picture */
+    gap: 20px;
+    padding: 20px;
+}
+
+.book-card {
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Card internal text should not have tan background */
+.book-card h3, .book-card p, .card-buttons {
+    background-color: transparent;
+}
+
+.card-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.borrow-btn {
+    background-color: rgb(62, 198, 78);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+.remove-btn {
+    background-color: rgb(215, 81, 81);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+
+    cursor: pointer;
+}
+
+/* Form Layout Classes */
+.hidden { display: none; }
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    margin: 0 20px 20px 20px;
+    background-color: white;
+}
+
+.input-group label { background-color: transparent; display: block; }
+.full-width { grid-column: span 2; }
+.submit-btn {
+    grid-column: span 2;
+    background-color: #3b5998;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
